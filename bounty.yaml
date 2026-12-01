@@ -125,7 +125,7 @@ bounty:
     category: model
     title: GAN PyHealth 2.0 Migration
     description: "Port pyhealth/models/gan.py to the PyHealth 2.0 BaseModel and SampleDataset API with unit tests and an example notebook. Coordinate with open PR #1303, which adds a MIMIC-III code-set mode. [code](https://github.com/sunlabuiuc/PyHealth/blob/master/pyhealth/models/gan.py)"
-    complete: ~
+    complete: "@Booshdag-io"
   - id: 22
     priority: 2
     category: model
